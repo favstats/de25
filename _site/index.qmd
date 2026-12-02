@@ -36,6 +36,7 @@ options(scipen = 999)
 # options(highcharter.lang = hcoptslang)
 
 # setwd("C:/Users/favstats/Dropbox/postdoc/is24/")
+here::i_am("_site/index.qmd")
 source(here::here("utils.R"))
 source(here::here("party_utils.R"))
 

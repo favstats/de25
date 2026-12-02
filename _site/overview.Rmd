@@ -14,6 +14,7 @@ Explore the data yourself:
 
 ```{r, fig.width= 11, fig.height=8, dpi = 300, echo = F, warning=F, message=F}
 library(tidyverse)
+here::i_am("_site/overview.Rmd")
 source("../party_utils.R")
 election_dat30 %>%
 

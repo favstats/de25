@@ -29,6 +29,7 @@ library(gt)
 pacman::p_load(knitr, tidyverse, rmarkdown, openxlsx, shiny, rvest)
 
 # here::dr_here()
+here::i_am("_site/demographics.qmd")
 source(here::here("utils.R"))
 source(here::here("party_utils.R"))
 

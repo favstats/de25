@@ -28,6 +28,7 @@ library(gt)
 
 pacman::p_load(knitr, tidyverse, rmarkdown, openxlsx, sf, shiny)
 
+here::i_am("_site/location.qmd")
 source(here::here("utils.R"))
 source(here::here("party_utils.R"))
 

@@ -98,6 +98,8 @@ jobs:
             any::httr2
             any::openssl
             any::priceR
+      - name: "Test targeting responses and snapshot publication"
+        run: Rscript --vanilla tests/test-targeting.R
       - name: "Script - Update Dashboard"
         run: Rscript 'start.R'
       - name: "Commit"

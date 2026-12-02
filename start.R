@@ -25,7 +25,7 @@ render_it <- function(...) {
   
 }
 
-render_it <- purrr::possibly(render_it, otherwise = NULL)
+## Propagate rendering errors so Actions skips the publication commit.
 dir("_site", full.names = T) %>% keep(~str_detect(.x, "qmd")) %>% keep(~str_detect(.x, "qmd")) %>% walk(render_it)
 
 rmarkdown::render(
